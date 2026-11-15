@@ -1,0 +1,23 @@
+{
+  "name": "baker-plugins",
+  "description": "Official Baker plugins by Synapse Labs.",
+  "owner": {
+    "name": "Synapse Labs",
+    "url": "https://b4ker.io/"
+  },
+  "plugins": [
+    {
+      "name": "baker",
+      "source": "./",
+      "displayName": "Baker",
+      "description": "Analyze campaigns and advertising insights from your Baker workspace.",
+      "category": "Sales & Marketing",
+      "tags": [
+        "advertising",
+        "analytics",
+        "campaigns",
+        "marketing"
+      ]
+    }
+  ]
+}

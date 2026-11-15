@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "baker": {
+      "type": "streamable-http",
+      "url": "https://b4ker.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "mcp:project:read",
+              "mcp:product-access:read"
+            ],
+            "defaultScopes": [
+              "mcp:project:read",
+              "mcp:product-access:read",
+              "mcp:campaigns:read",
+              "mcp:insights:read",
+              "mcp:organic:read",
+              "mcp:knowledge:read",
+              "mcp:calendar:read",
+              "mcp:content:read",
+              "mcp:experiments:read",
+              "mcp:strategy:read",
+              "mcp:search:read",
+              "mcp:organization-health:read"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

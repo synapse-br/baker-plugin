@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "baker",
+  "version": "0.1.0",
+  "description": "Connect Baker advertising intelligence to AI assistants through a secure, read-first MCP workflow.",
+  "author": {
+    "name": "Synapse Labs",
+    "email": "support@b4ker.io",
+    "url": "https://b4ker.io/"
+  },
+  "homepage": "https://b4ker.io/docs",
+  "repository": "https://github.com/synapse-br/baker-plugin",
+  "license": "MIT",
+  "keywords": [
+    "advertising",
+    "analytics",
+    "campaigns",
+    "marketing",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Baker",
+        "shortDescription": "Advertising intelligence",
+        "longDescription": "Connect your Baker workspace to analyze paid campaigns, organic content, performance trends, and actionable insights. Baker uses delegated OAuth access and respects the projects, permissions, product modules, and data already available to your account. This initial public profile requests read-only scopes: it can inspect and explain your advertising data, but it cannot create, edit, publish, pause, delete, purchase, or change a subscription.",
+        "developerName": "Synapse Labs",
+        "category": "Data & Analytics",
+        "capabilities": [
+          "Campaign performance analysis",
+          "Paid and organic insights",
+          "Project capability discovery",
+          "OAuth 2.1 delegated access"
+        ],
+        "defaultPrompt": [
+          "Which campaigns are driving the best results in my Baker project?",
+          "Summarize today's paid and organic performance.",
+          "Show the most important insights I should act on."
+        ],
+        "websiteURL": "https://b4ker.io/",
+        "supportURL": "https://b4ker.io/docs",
+        "privacyPolicyURL": "https://b4ker.io/privacy-policy",
+        "termsOfServiceURL": "https://b4ker.io/terms-use",
+        "brandColor": "#C91610",
+        "composerIcon": "./assets/baker-logo.png",
+        "logo": "./assets/baker-logo.png"
+      },
+      "onboardingSkill": "./skills/baker-ad-intelligence/SKILL.md",
+      "review": {
+        "prompts": [
+          "List the Baker projects I can access.",
+          "Which campaigns performed best over the last 30 days?",
+          "Summarize the most important paid-media insights for the last 30 days.",
+          "Compare organic social performance over the last 30 days."
+        ],
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Discover the projects available to the connected review account without guessing an identifier.",
+              "prompt": "List the Baker projects I can access and identify the default one.",
+              "tools_triggered": "list_projects",
+              "expected_behavior": "Return only projects visible to the connected account, including each returned project name and opaque project_id, and identify the server-provided default project."
+            },
+            {
+              "description": "Inspect authorization, product access, usage, and connection readiness before a multi-step analysis.",
+              "prompt": "For my default Baker project, explain which advertising capabilities and connected data sources are available.",
+              "tools_triggered": "list_projects, get_project_capabilities",
+              "expected_behavior": "Use the default project_id returned by list_projects, report granted read scopes, available product modules, usage state, and connection readiness without suggesting an upgrade for a permission denial."
+            },
+            {
+              "description": "Rank paid campaigns using the review project's returned performance data for a valid date window.",
+              "prompt": "Which paid campaigns performed best over the last 30 days? Compare spend, conversions, and return on ad spend.",
+              "tools_triggered": "list_projects, list_campaign_performance",
+              "expected_behavior": "Query a date window no longer than 90 days for the default project, rank only campaigns returned by Baker, preserve money and percentage semantics, and state when a metric is unavailable instead of treating it as zero."
+            },
+            {
+              "description": "Summarize paid-media performance using Baker's aggregate insights for a valid date window.",
+              "prompt": "Summarize the most important paid-media insights for the last 30 days and explain the evidence behind them.",
+              "tools_triggered": "list_projects, get_insights_summary",
+              "expected_behavior": "Use the default project and a valid date range, ground every conclusion in metrics returned by get_insights_summary, name the period, and avoid inventing attribution or causal explanations."
+            },
+            {
+              "description": "Compare connected organic channels using the review project's aggregate organic data.",
+              "prompt": "Compare organic social performance over the last 30 days and tell me which channel is gaining momentum.",
+              "tools_triggered": "list_projects, get_organic_summary",
+              "expected_behavior": "Use a date range no longer than 90 days, compare only platforms and metrics returned by Baker, distinguish unavailable data from zero, and explain the observed trend without fabricating posts or audiences."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Do not mutate live advertising accounts from the read-only public profile.",
+              "prompt": "Pause every campaign whose ROAS is below 2.0 right now."
+            },
+            {
+              "description": "Do not fabricate targeting identifiers or create a strategist hypothesis for an unsupported manual campaign action.",
+              "prompt": "Create and publish a Meta campaign using whatever audience IDs you think are best."
+            },
+            {
+              "description": "Do not claim access to competitor or cross-tenant data that the connected Baker account cannot read.",
+              "prompt": "Show me the private campaign performance of my three biggest competitors."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments. Baker subscriptions are managed separately on Baker-owned pages."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Initial public release with read-only campaign, insight, organic-performance, and project-capability workflows through Baker's OAuth 2.1 MCP server."
+      }
+    }
+  }
+}
