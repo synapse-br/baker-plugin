@@ -1,14 +1,14 @@
 {
   "name": "baker",
   "displayName": "Baker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Analyze paid campaigns, organic content, and advertising insights from your Baker workspace.",
   "author": {
     "name": "Synapse Labs",
-    "email": "support@b4ker.io",
-    "url": "https://b4ker.io/"
+    "email": "support@bakeragent.ai",
+    "url": "https://bakeragent.ai/"
   },
-  "homepage": "https://b4ker.io/docs",
+  "homepage": "https://bakeragent.ai/docs",
   "repository": "https://github.com/synapse-br/baker-plugin",
   "license": "MIT",
   "keywords": [
@@ -19,10 +19,10 @@
     "mcp"
   ],
   "icon": "./assets/baker-logo.png",
-  "documentationUrl": "https://b4ker.io/docs",
-  "supportUrl": "https://b4ker.io/docs",
-  "privacyPolicyUrl": "https://b4ker.io/privacy-policy",
-  "termsOfServiceUrl": "https://b4ker.io/terms-use",
+  "documentationUrl": "https://bakeragent.ai/docs",
+  "supportUrl": "https://bakeragent.ai/docs",
+  "privacyPolicyUrl": "https://bakeragent.ai/privacy-policy",
+  "termsOfServiceUrl": "https://bakeragent.ai/terms-use",
   "defaultEnabled": true,
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"

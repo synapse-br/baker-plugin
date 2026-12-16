@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "baker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Connect Baker advertising intelligence to AI assistants through a secure, read-first MCP workflow.",
   "author": {
     "name": "Synapse Labs",
-    "email": "support@b4ker.io",
-    "url": "https://b4ker.io/"
+    "email": "support@bakeragent.ai",
+    "url": "https://bakeragent.ai/"
   },
-  "homepage": "https://b4ker.io/docs",
+  "homepage": "https://bakeragent.ai/docs",
   "repository": "https://github.com/synapse-br/baker-plugin",
   "license": "MIT",
   "keywords": [
@@ -37,10 +37,10 @@
           "Summarize today's paid and organic performance.",
           "Show the most important insights I should act on."
         ],
-        "websiteURL": "https://b4ker.io/",
-        "supportURL": "https://b4ker.io/docs",
-        "privacyPolicyURL": "https://b4ker.io/privacy-policy",
-        "termsOfServiceURL": "https://b4ker.io/terms-use",
+        "websiteURL": "https://bakeragent.ai/",
+        "supportURL": "https://bakeragent.ai/docs",
+        "privacyPolicyURL": "https://bakeragent.ai/privacy-policy",
+        "termsOfServiceURL": "https://bakeragent.ai/terms-use",
         "brandColor": "#C91610",
         "composerIcon": "./assets/baker-logo.png",
         "logo": "./assets/baker-logo.png"

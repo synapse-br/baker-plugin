@@ -3,7 +3,7 @@
   "mcpServers": {
     "baker": {
       "type": "streamable-http",
-      "url": "https://b4ker.io/mcp",
+      "url": "https://bakeragent.ai/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
