@@ -1,25 +1,28 @@
 {
-  "name": "baker",
-  "displayName": "Baker",
-  "version": "0.2.0",
-  "description": "Analyze paid campaigns, organic content, and advertising insights from your Baker workspace.",
+  "name": "bakeragent",
+  "displayName": "Baker (bakeragent.ai)",
+  "version": "0.3.0",
+  "description": "Baker (bakeragent.ai) is an AI marketing agent for paid ads and organic social. This plugin analyzes campaigns, organic content and insights from your workspace. Not affiliated with withbaker.com.",
   "author": {
     "name": "Synapse Labs",
     "email": "support@bakeragent.ai",
     "url": "https://bakeragent.ai/"
   },
-  "homepage": "https://bakeragent.ai/docs",
+  "homepage": "https://bakeragent.ai/docs/mcp",
   "repository": "https://github.com/synapse-br/baker-plugin",
   "license": "MIT",
   "keywords": [
     "advertising",
+    "ai-marketing-agent",
     "analytics",
     "campaigns",
+    "instagram-scheduling",
     "marketing",
-    "mcp"
+    "mcp",
+    "social-media"
   ],
   "icon": "./assets/baker-logo.png",
-  "documentationUrl": "https://bakeragent.ai/docs",
+  "documentationUrl": "https://bakeragent.ai/docs/mcp",
   "supportUrl": "https://bakeragent.ai/docs",
   "privacyPolicyUrl": "https://bakeragent.ai/privacy-policy",
   "termsOfServiceUrl": "https://bakeragent.ai/terms-use",

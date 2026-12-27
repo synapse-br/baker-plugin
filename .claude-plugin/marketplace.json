@@ -1,22 +1,23 @@
 {
   "name": "baker-plugins",
-  "description": "Official Baker plugins by Synapse Labs.",
+  "description": "Official Baker (bakeragent.ai) plugins by Synapse Labs.",
   "owner": {
     "name": "Synapse Labs",
     "url": "https://bakeragent.ai/"
   },
   "plugins": [
     {
-      "name": "baker",
+      "name": "bakeragent",
       "source": "./",
-      "displayName": "Baker",
-      "description": "Analyze campaigns and advertising insights from your Baker workspace.",
+      "displayName": "Baker (bakeragent.ai)",
+      "description": "Analyze campaigns, organic content and insights from your Baker (bakeragent.ai) workspace. Not affiliated with withbaker.com.",
       "category": "Sales & Marketing",
       "tags": [
         "advertising",
         "analytics",
         "campaigns",
-        "marketing"
+        "marketing",
+        "social-media"
       ]
     }
   ]
