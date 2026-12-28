@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "baker": {
+    "bakeragent": {
       "type": "http",
       "url": "https://bakeragent.ai/mcp",
       "oauth": {

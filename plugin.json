@@ -1,22 +1,25 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "baker",
-  "version": "0.2.0",
-  "description": "Connect Baker advertising intelligence to AI assistants through a secure, read-first MCP workflow.",
+  "version": "0.3.0",
+  "description": "Connect Baker (bakeragent.ai), the AI marketing agent for paid ads and organic social, to AI assistants through a secure, read-first MCP workflow.",
   "author": {
     "name": "Synapse Labs",
     "email": "support@bakeragent.ai",
     "url": "https://bakeragent.ai/"
   },
-  "homepage": "https://bakeragent.ai/docs",
+  "homepage": "https://bakeragent.ai/docs/mcp",
   "repository": "https://github.com/synapse-br/baker-plugin",
   "license": "MIT",
   "keywords": [
     "advertising",
+    "ai-marketing-agent",
     "analytics",
     "campaigns",
+    "instagram-scheduling",
     "marketing",
-    "mcp"
+    "mcp",
+    "social-media"
   ],
   "extensions": {
     "com.openai": {
