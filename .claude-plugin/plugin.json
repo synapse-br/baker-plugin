@@ -1,7 +1,7 @@
 {
   "name": "bakeragent",
   "displayName": "Baker (bakeragent.ai)",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Baker (bakeragent.ai) is an AI marketing agent for paid ads and organic social. This plugin analyzes campaigns, organic content and insights from your workspace. Not affiliated with withbaker.com.",
   "author": {
     "name": "Synapse Labs",
